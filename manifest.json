@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "donz.wallpaper",
+  "name": "Donz wallpapers",
+  "version": "1.0.0",
+  "author": "Don Z",
+  "license": "MIT",
+  "description": "Cicla el estilo de un living wallpaper (topo/flow/zen) desde la barra de Omarchy.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Donz wallpapers",
+    "description": "Un icono en la barra que cicla el estilo del fondo. Click cambia el estilo y regenera el wallpaper.",
+    "category": "Appearance",
+    "allowMultiple": false,
+    "defaults": {
+      "command": "mwm-wallpaper-style",
+      "pollSeconds": 15
+    },
+    "schema": [
+      { "key": "command", "type": "string", "label": "Wallpaper CLI", "defaultValue": "mwm-wallpaper-style", "description": "Comando (en el PATH) que expone `<cmd> status` (JSON tipo waybar con `class`) y `<cmd> cycle`. Ver README." },
+      { "key": "pollSeconds", "type": "integer", "label": "Refresh interval (seconds)", "min": 5, "max": 600, "step": 5, "defaultValue": 15 }
+    ]
+  }
+}

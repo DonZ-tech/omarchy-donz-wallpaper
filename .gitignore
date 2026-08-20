@@ -1,0 +1,3 @@
+# Nada que ignorar por ahora; el plugin es puro QML/JS/JSON.
+*.qmlc
+*.jsc
